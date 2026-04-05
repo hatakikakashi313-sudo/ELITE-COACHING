@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Sports Coaching | Bodybuilding, Yoga & Cardio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">ELITE COACHING</div>
+        <div class="nav-links">
+            <a href="#programmes">Programmes</a>
+            <a href="#coaches">Coaches</a>
+            <a href="#inscription" class="btn-nav">Join Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Transform Your Body.<br>Master Your Mind.</h1>
+            <p>Expert coaching in Bodybuilding, Yoga, and Cardio. Choose your path and start your journey today.</p>
+            <a href="#inscription" class="cta-button">Start Your Journey</a>
+        </div>
+    </section>
+
+    <!-- Programmes Section -->
+    <section id="programmes" class="programmes">
+        <div class="container">
+            <h2>Our Programmes</h2>
+            <div class="programmes-grid">
+                <!-- Bodybuilding -->
+                <div class="programme-card">
+                    <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Bodybuilding" class="programme-img">
+                    <div class="programme-info">
+                        <span class="programme-tag">Strength</span>
+                        <h3>Bodybuilding</h3>
+                        <p>Build muscle mass, increase strength, and sculpt your physique with hypertrophy-focused training.</p>
+                        <div class="price">$39.99<span>/month</span></div>
+                        <a href="#inscription" class="cta-button" style="padding: 10px 20px; font-size: 1rem;">Join Now</a>
+                    </div>
+                </div>
+
+                <!-- Yoga -->
+                <div class="programme-card">
+                    <img src="https://www.apollosportingclub.com/public/img/big/A74042981jpg_64418d35baf9d.jpg" alt="Yoga" class="programme-img">
+                    <div class="programme-info">
+                        <span class="programme-tag">Flexibility</span>
+                        <h3>Yoga & Wellness</h3>
+                        <p>Improve flexibility, reduce stress, and find balance through guided yoga sessions and meditation.</p>
+                        <div class="price">$25<span>/month</span></div>
+                        <a href="#inscription" class="cta-button" style="padding: 10px 20px; font-size: 1rem;">Join Now</a>
+                    </div>
+                </div>
+
+                <!-- Cardio -->
+                <div class="programme-card">
+                    <img src="https://nutritionsource.hsph.harvard.edu/wp-content/uploads/2021/11/pexels-pavel-danilyuk-6339341-scaled.jpg" alt="Cardio" class="programme-img">
+                    <div class="programme-info">
+                        <span class="programme-tag">Endurance</span>
+                        <h3>Cardio & HIIT</h3>
+                        <p>Boost your heart health, burn fat, and improve endurance with high-intensity interval training.</p>
+                        <div class="price">$20<span>/month</span></div>
+                        <a href="#inscription" class="cta-button" style="padding: 10px 20px; font-size: 1rem;">Join Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coaches Section -->
+    <section id="coaches" class="coaches">
+        <div class="container">
+            <h2>Meet Your Coaches</h2>
+            <div class="coaches-grid">
+                <div class="coach-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9p2vbp43O-J6YCGLpOpOrg2x40y98IrmPgA&s" alt="Bodybuilding Coach" class="coach-img">
+                    <div class="coach-info">
+                        <h3>Hany Rambod</h3>
+                        <p class="coach-role">Bodybuilding Specialist</p>
+                        <p>Expert in hypertrophy and nutrition for muscle growth.</p>
+                    </div>
+                </div>
+
+                <div class="coach-card">
+                    <img src="https://bab-zouina.com/wp-content/uploads/elementor/thumbs/IMG_8300-pb9l803oqwzxzx9azkhl8osutll48205aqpaos52mg.jpg" alt="Yoga Coach" class="coach-img">
+                    <div class="coach-info">
+                        <h3>Ahlam Khafi</h3>
+                        <p class="coach-role">Yoga Instructor</p>
+                        <p>Certified in Hatha and Vinyasa flow for mind-body connection.</p>
+                    </div>
+                </div>
+
+                <div class="coach-card">
+                    <img src="https://c.superprof.com/i/m/29472908/300/20250806011243/29472908.webp" alt="Cardio Coach" class="coach-img">
+                    <div class="coach-info">
+                        <h3>Akhalouf</h3>
+                        <p class="coach-role">Cardio & HIIT Coach</p>
+                        <p>Specialized in endurance training and fat loss protocols.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inscription Form Section -->
+    <section id="inscription" class="inscription">
+        <div class="container">
+            <h2>Join Elite Coaching</h2>
+            <p style="margin-bottom: 30px;">Fill out the form below to register for your preferred programme.</p>
+            
+            <form class="inscription-form" onsubmit="handleInscription(event)">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+1 234 567 890" required>
+                </div>
+                <div class="form-group">
+                    <label for="programme">Select Programme</label>
+                    <select id="programme" name="programme" required>
+                        <option value="" disabled selected>Choose your goal...</option>
+                        <option value="bodybuilding">Bodybuilding - $39,99/month</option>
+                        <option value="yoga">Yoga & Wellness - $25/month</option>
+                        <option value="cardio">Cardio & HIIT - $20/month</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Goals</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us about your fitness goals..."></textarea>
+                </div>
+                <button type="submit">Register Now</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 Elite Sports Coaching. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
